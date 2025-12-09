@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  chatboat:
+    build: .
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env
+    restart: unless-stopped
+    # Let the image entrypoint start Streamlit with desired flags.
